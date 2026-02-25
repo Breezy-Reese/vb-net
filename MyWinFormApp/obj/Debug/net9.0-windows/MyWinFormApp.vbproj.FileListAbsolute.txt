@@ -1,0 +1,15 @@
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\bin\Debug\net9.0-windows\MyWinFormApp.exe
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\bin\Debug\net9.0-windows\MyWinFormApp.deps.json
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\bin\Debug\net9.0-windows\MyWinFormApp.runtimeconfig.json
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\bin\Debug\net9.0-windows\MyWinFormApp.dll
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\bin\Debug\net9.0-windows\MyWinFormApp.pdb
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\MyWinFormApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\MyWinFormApp.AssemblyInfoInputs.cache
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\MyWinFormApp.AssemblyInfo.vb
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\MyWinFormApp.vbproj.CoreCompileInputs.cache
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\MyWinFormApp.sourcelink.json
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\MyWinFormApp.dll
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\refint\MyWinFormApp.dll
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\MyWinFormApp.pdb
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\MyWinFormApp.genruntimeconfig.cache
+C:\Users\Basilmutuku\OneDrive\Desktop\EDP\MyWinFormApp\obj\Debug\net9.0-windows\ref\MyWinFormApp.dll
